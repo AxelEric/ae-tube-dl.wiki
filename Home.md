@@ -1,5 +1,16 @@
-<link rel="stylesheet" href="./assets/css/md.css">
+<style>
+img[src*="#disc-ico"] {
+    height: 32px;
+    float: left;
 
+}
+img[src*="#disc-txt"] {
+    padding-bottom: 5px;
+    margin-left: 15px;
+    height: 28px;
+}
+
+</style>
 <div id="right" class="right-box">
 
 ***`Menu`***
@@ -20,8 +31,9 @@
 
 # ae-tube-dl
 
-> <img src="./assets/snippets/disclamer/disclamer.ico" height=32px;><img src="./assets/snippets/disclamer/disclamer.svg"
- style="padding-bottom: 5px; margin-left: 15px; height: 28px;">
+
+
+> <img src="https://raw.githubusercontent.com/AxelEric/ae-tube-dl/20210321/assets/snippets/disclamer/disclamer.ico" height=24px;>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/AxelEric/ae-tube-dl/20210321/assets/snippets/disclamer/disclamer.svg" style="padding-bottom: 5px; margin-left: 30px; height: 28px;">
 >
 > This repo contain a copy of the PowerSell script written by [mpb10@github.com](https://github.com/mpb10/PowerShell-Youtube-dl).
 
