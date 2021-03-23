@@ -30,4 +30,4 @@ I finally opted for a font-end developed on Electron in a spirit of compatibilit
 
 Also being developing a Markdown documentation generation API, I plan to use it in production testing in this repo.
 
-<img href="https://github.com/AxelEric/ae-tube-dl/blob/20210321/assets/img/top.png" style$"width: 5em; padding: 0 3em 1em 0; position: float-right; position: fixed; bottom: 0px; right: 0px"> 
+<!--img src="https://github.com/AxelEric/ae-tube-dl/blob/20210321/assets/img/top.png" style="width: 5em; padding: 0 3em 1em 0; position: float-right; position: fixed; bottom: 0px; right: 0px"--> 
