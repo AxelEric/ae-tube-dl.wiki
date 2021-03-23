@@ -1,37 +1,4 @@
-<style>
-img[src*="#disc-ico"] {
-    height: 32px;
-    float: left;
-
-}
-img[src*="#disc-txt"] {
-    padding-bottom: 5px;
-    margin-left: 15px;
-    height: 28px;
-}
-
-</style>
-<div id="right" class="right-box">
-
-***`Menu`***
-
-[ae-tube-dl](./readme.md#ae-tube-dl)
-- [Repo Original Purpose](./readme.md#Repo-Original-Purpose)
-- [Electron](./readme.md#Electron)
-- [Docs](./readme.md#Docs)
-
-
-</div>
-
-<div id="left" class="left-box">
-
-***`Table of content`***
-
-</div>
-
 # ae-tube-dl
-
-
 
 > <img src="https://raw.githubusercontent.com/AxelEric/ae-tube-dl/20210321/assets/snippets/disclamer/disclamer.ico" height=24px;>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/AxelEric/ae-tube-dl/20210321/assets/snippets/disclamer/disclamer.svg" style="padding-bottom: 5px; margin-left: 30px; height: 28px;">
 >
